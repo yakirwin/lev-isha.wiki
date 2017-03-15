@@ -2,7 +2,7 @@
 
 ## Team Members
 <a href="https://github.com/yakirwin/">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Yakir Winograd" width="100" height="100">
+<img src="https://avatars2.githubusercontent.com/u/26036895?v=3&s=400" alt="Yakir Winograd" width="100" height="100">
 <a href="https://github.com/tchvu3">
 <img src="https://avatars0.githubusercontent.com/u/22949222?v=3&s=400" alt="Avihu Harush" width="100" height="100">
 <a href="https://github.com/JonathanMai">
