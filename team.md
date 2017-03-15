@@ -10,7 +10,7 @@
 <a href="https://github.com/elchaibentov">
 <img src="https://avatars1.githubusercontent.com/u/26062218?v=3&s=400" alt="Elchai Ben tov" width="100" height="100">
 <a href="https://github.com/tzlilal">
-<img src="https://avatars3.githubusercontent.com/u/26070514?v=3&s=400" alt="Tzlil Alfasi" width="100" height="100"><sup>1</sup>
+<img src="https://avatars3.githubusercontent.com/u/26070514?v=3&s=400" alt="Tzlil Alfasi" width="100" height="100">
 
 ## Team Diversity
 הצוות הינו מגוון ביותר, ניתן לראות כי מלבד העובדה כי הצוות מורכב מנשים וגברים כאחד, הקבוצה מורכבת מאינדיבידואליים בעלי דעות פוליטיות ממגוון הקשת הפוליטית,  השקפות עולם שונות ומרובות, וקירבות שונות לדת.
@@ -32,6 +32,3 @@
 We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
