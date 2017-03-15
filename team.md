@@ -13,9 +13,11 @@
 <img src="https://avatars3.githubusercontent.com/u/26070514?v=3&s=400" alt="Tzlil Alfasi" width="100" height="100">
 
 ## Team Diversity
-הצוות הינו מגוון ביותר, ניתן לראות כי מלבד העובדה כי הצוות מורכב מנשים וגברים כאחד, הקבוצה מורכבת מאינדיבידואליים בעלי דעות פוליטיות ממגוון הקשת הפוליטית,  השקפות עולם שונות ומרובות, וקירבות שונות לדת.
-כל חברי הקבוצה הינם ילידי הארץ, בעלי מוצאים שונים, מזרחים, אשכנזים, ויוני.
-כמו כן חברי הקבוצה שוכנים בקצוות העיר, כאשר אחד מהם אף גר בהתנחלות מעלה אדומים. כל חברי הצוות לומדים לתואר ראשון בהנדסת תוכנה במכללת עזריאלי בירושלים.
+Our team is highly diverse, it's easily visible that our group consist of male and female individuals, that work as one coherent unit to achieve a common goal.
+this project is created, developed and produced by a multicultural team of various religious faiths and beliefs.
+each and every member of our team is of different origin and ethnicity.
+additionally, our team members live all across Jerusalem, and additional member living in ma'ale adumim.
+each and every member of our group is a B.Sc student in software engineering.
 
 ## Client
 
