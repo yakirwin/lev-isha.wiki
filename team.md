@@ -20,10 +20,10 @@ additionally, our team members live all across Jerusalem, and additional member 
 each and every member of our group is a B.Sc student in software engineering.
 
 ## Client
-
-### Other stakeholders in the project
 - Client: Hadassah Ein-Kerem
 - Type: Organization
+
+### Other stakeholders in the project
 
 ## Team Values
 
