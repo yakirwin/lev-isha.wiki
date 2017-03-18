@@ -8,7 +8,7 @@
 The developed app will allow women to receive information easily and efficiently by supplying their physical information (and by saving their information locally on their device). furthermore, beside raw information regarding examination and recommendations you'll be able to add reminders to your device calendar (regarding future examinations and such).
 
 ### Initial Design
-"1. Coordinate expectations with the client.
+1. Coordinate expectations with the client.
 2. Initial program design and deciding which development environment to use.
 3. Writing the app's core functionality (without the user interface).
 4. Writing the app's user interface.
