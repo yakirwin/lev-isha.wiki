@@ -40,6 +40,6 @@ Instances of abusive, harassing, or otherwise unacceptable behavior may be repor
 This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, available from http://contributor-covenant.org/version/1/0/0/
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
+We discuss development at our [gitter channel](https://gitter.im/jce-il/lev-isha) and at our private whatsapp group chat.
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+You can contact us by our representative [mail](yakirwin@gmail.com).
