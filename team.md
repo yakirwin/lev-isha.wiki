@@ -6,7 +6,7 @@
 <a href="https://github.com/tchvu3">
 <img src="https://avatars0.githubusercontent.com/u/22949222?v=3&s=400" alt="Avihu Harush" width="100" height="100">
 <a href="https://github.com/JonathanMai">
-<img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="Jonathan Maimon" width="100" height="100">
+<img src="https://avatars0.githubusercontent.com/u/26069883?v=3&u=19064c24047f280860966d3f66cef5e6d3adf47a&s=400" alt="Jonathan Maimon" width="100" height="100">
 <a href="https://github.com/elchaibentov">
 <img src="https://avatars1.githubusercontent.com/u/26062218?v=3&s=400" alt="Elchai Ben tov" width="100" height="100">
 <a href="https://github.com/tzlilal">
