@@ -1,25 +1,21 @@
-### שם הארגון וההצעה
+### Organization Name
 המרכז לבריאות לב האישה
 
-### המערכת
-תפותח אפליקציה שתאפשר לנשים לקבל מידע בקלות וביעילות ע"י הכנסת הנתונים האישיים שלהן לאפליקציה (ושמירת הנתונים למען גישה עתידית מהירה). כמו כן, מלבד מידע גולמי בנוגע לבדיקות והמלצות, ניתן להגדיר תזכורות אוטומטיות בלוח השנה של הפלאפון לבדיקות עתידיות, בנוסף לעזרה בהבנת תוצאות של בדיקות ( מדדי בדיקת דם למשל).
+### Proposed App Name
+המרכז לבריאות לב האישה
 
-### שם מוצע לפרויקט ולמוצר (באנגלית)
-Hearty
+### System
+The developed app will allow women to receive information easily and efficiently by supplying their physical information (and by saving their information locally on their device). furthermore, beside raw information regarding examination and recommendations you'll be able to add reminders to your device calendar (regarding future examinations and such).
 
-### תיכון ראשוני
-http://imgur.com/oF1txFQ
+### Initial Design
+"1. Coordinate expectations with the client.
+2. Initial program design and deciding which development environment to use.
+3. Writing the app's core functionality (without the user interface).
+4. Writing the app's user interface.
+5. Bug fixes and preparation for launch.
+6. Presenting the final product to the client, and app launching.
 
-### תכנון ראשוני
-"1. תיאום ציפיות מול הלקוח
-2. תיכון ראשוני והחלטה על סביבת הפיתוח
-3. כתיבת ליבת המערכת המפותחת (רק האלגוריתמים, ללא ממשק)
-4. הכנת ממשק האפליקציה
-5. ניקוי באגים והכנה להשקה
-6. הצגה ללקוח, ובמידה ואישור, השקה."
-
-### סיכונים
-"1. מחסור בזמן בזמן הפיתוח => תיאום ציפות בנוגע לקנה המידה של הפרויקט, יש מספר חודשים בלבד לעבוד על המערכת, וחשוב להיות ראליים בנוגע למה אפשרי בזמן זה.
-2. חוסר שיתוף פעולה בין חברי הצוות => שמירה על חלוקת תפקידים, אך בו בזמן חשוב לשמור על תקשורת פתוחה ותיאום בין חברי הצוות.
-3. הלקוח אינו בטוח בעצמו מה רצונו מן המערכת => לכתוב תוכנה מודולרית ככל האפשר, כך שנוכל לשנות חלקים נרחבים לפי הצורך ללא שינוי מרחיק לכת בקוד עצמו."
-
+### Risks
+1. Time shortage => Coordinate expectations with the client as to this project's scope and our capabilities regarding our available time, it's important to be realistic as to what we can achieve in our short time.
+2. Lack of coordination between group members => clear distribution Of work between group members while keeping a healthy communication between us.
+3. The client is unsure of what he wants => write a program as modular as possible to enable future changes easily, also create a somewhat functional prototype to present to the client as soon as possible.
