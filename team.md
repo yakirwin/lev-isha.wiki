@@ -42,4 +42,4 @@ This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, av
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/lev-isha) and at our private whatsapp group chat.
 
-You can contact us by our representative [mail](yakirwin@gmail.com).
+You can contact us by our representative mail at yakirwin@gmail.com.
