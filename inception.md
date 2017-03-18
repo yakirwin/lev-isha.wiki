@@ -23,14 +23,19 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ## Development
 
 ### Tools
+Android Studio IDE 
 
 ### Deployment
+https://www.heroku.com/
 
 ### Version Control
+This github repository
 
 ### Coding Convention
+https://source.android.com/source/code-style.html#java-style-rules
 
 ### Initial Architecture
+
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
