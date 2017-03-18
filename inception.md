@@ -15,9 +15,9 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 |---|------|----------|----------|
 | 1 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
 | 2 | New Team | Low | Diversity will help us overcome problems |
-| 3 | Mauchines Broke | High | Back up all the data every day |
-| 4 | Development took longer than expected | Medium | Weekly meetings about where we stand (development wise) and if needed do less functionalities with the costumer approval |
-| 5 | Not enough time to develope the app | Medium | Documentation of everything we do |
+| 3 | Machines Broke | High | Back up all the data |
+| 4 | Development took longer than expected | Medium | Weekly meetings about where we stand (development wise) and if needed, do less functionalities with the costumer approval |
+| 5 | Not enough time to develop the app | Medium | Documenting everything we do |
 
 
 ## Development
