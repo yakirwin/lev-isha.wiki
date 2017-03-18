@@ -23,8 +23,6 @@ each and every member of our group is a B.Sc student in software engineering.
 - Client: Hadassah Ein-Kerem
 - Type: Organization
 
-### Other stakeholders in the project
-
 ## Team Values
 
 0. A
