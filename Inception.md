@@ -1,9 +1,9 @@
 # Project Inception / Planning Page
 
 ### Process
-Out first step involves an initial planing and general drawing of the core functionality of our app and the systems at play while figuring out how they should work with each other. also, we had to set-up our git repository to be able to upload and share data easily with each other.
+Out first step involves an initial planning and general drawing of the core functionality of our app and the systems at play while figuring out how they should work with each other. also, we had to set-up our git repository to be able to upload and share data easily with each other.
 After that we'll begin to get our feet wet with some android-centric coding, while slowly writing the program's core functionality and connecting it to the hospitals server (no user interface as of yet).
-The third part would be writing a simple user interface as fast as possible to present a functional prototype to our client, after that we will work closely with our contacts to produce a pleasing interface, based on real patients feedback if possible.
+The third part would be writing a simple user interface as fast as possible to present a functional app to our client (even if not fully realised as of yet), after that we will work closely with our contacts to produce a pleasing interface, based on real patients feedback if possible.
 Finally we would add additional features, assuming our schedule would allow it.
 
 ### Initial Feature List
@@ -16,9 +16,16 @@ Finally we would add additional features, assuming our schedule would allow it.
 
 ### Initial Planning
 
-Iteration 0 =>
-Iteration 0 =>
-Iteration 0 =>
+Iteration 0 => Initial planning and setting up our repository, wiki, and choosing our development tools
+(Time Estimation: <1 Week)
+
+Iteration 1 => Writing the program's core functionality and connecting the app to the hospitals server (Time Estimation: 4 Weeks)
+
+Iteration 2 => Creating a basic user interface and presenting an alpha version to our client (Time Estimation: 2 Weeks)
+
+Iteration 3 => Working with real life patient on the apps user interface, while getting feedback on the overall feel and usefulness of the various features and bug fixes (Time Estimation: 3 Weeks)
+
+Iteration 4 => Adding additional features, given we had left enough time
 
 ### Risk Management
 
@@ -34,6 +41,8 @@ Iteration 0 =>
 
 ## Development
 
+We'll develop the requested app using Android Studio IDE, and it will be tested on multiple devices, both virtual and physical. The database in question will be the one that the hospital uses as we have little to no influence over that parameter.
+
 ### Tools
 Android Studio IDE 
 
@@ -48,11 +57,9 @@ https://source.android.com/source/code-style.html#java-style-rules
 
 ### Initial Architecture
 
-
 ![Deployment Diagram](https://github.com/yakirwin/lev-isha/blob/master/raw_materials/Initial%20Architecture.png?raw=true)
 
 ### Testing Strategy
 
-e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
-
-
+Various tests will be comprised, both by hand and automated, as we need to be able to test our app on wide range of devices, with various screen sizes, pixel densities, and OS versions.
+Each feature will be thoroughly tested to ensure a stable application.
