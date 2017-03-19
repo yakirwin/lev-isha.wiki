@@ -1,13 +1,24 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+Out first step involves an initial planing and general drawing of the core functionality of our app and the systems at play while figuring out how they should work with each other. also, we had to set-up our git repository to be able to upload and share data easily with each other.
+After that we'll begin to get our feet wet with some android-centric coding, while slowly writing the program's core functionality and connecting it to the hospitals server (no user interface as of yet).
+The third part would be writing a simple user interface as fast as possible to present a functional prototype to our client, after that we will work closely with our contacts to produce a pleasing interface, based on real patients feedback if possible.
+Finally we would add additional features, assuming our schedule would allow it.
 
 ### Initial Feature List
 
-0.
+0. Pleasing and clear user interface
+1. Setting up automatic calendar reminders (with the possibility of auto-renewal)
+2. Local save of ther users info
+3. Getting personal information regarding future checkups and health recommendations
+4. General health related info for further enrichment
 
 ### Initial Planning
+
+Iteration 0 =>
+Iteration 0 =>
+Iteration 0 =>
 
 ### Risk Management
 
@@ -38,7 +49,7 @@ https://source.android.com/source/code-style.html#java-style-rules
 ### Initial Architecture
 
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+![Deployment Diagram](https://github.com/yakirwin/lev-isha/blob/master/raw_materials/Initial%20Architecture.png?raw=true)
 
 ### Testing Strategy
 
