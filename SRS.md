@@ -16,12 +16,6 @@
 
 ### Prototype & Risk Status 
 
-###  [[SRS-Review-Summary]]
-
-## Optional: SRS External Document: 
-[link](./se-proj03-srs-template.docx)
-
-
 <hr/>
 
 ## Table of Contents
