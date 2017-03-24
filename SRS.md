@@ -42,9 +42,9 @@
     * [Additional Requirements](#additional-requirements)
   * [User Interface Prototype](#user-interface-prototype)
 
-==========================
-our introductio (to insert down below):
 
+our introduction (to insert down below):
+==========================
 ## Introduction
 ### Goal: 
 to supply a simple app for women to better their health choices and awareness. The goal is for the app to be fast and easy. Also it should help them be able to talk more informatively with their doctors.
