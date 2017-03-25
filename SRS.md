@@ -73,19 +73,13 @@ The application will be designed in Server-Client model
 
 ### Back-End
 * Data persistence using a Database
-* Chat system
-* User verification
-* User permissions (Admin, Team Manager, Volunteer, Guest)
+* User permissions (Admin, Guest)
 
 ### Front-End
-* Calendar view showing all the scheduled projects
-* User Signup system
-* User Login system
-* User profile (private \ public)
-* View project information
-* Chat system
-* [Team Manager] Update project information
 
+* User insert private information
+* Tips regarding: health care, diet, fitness etc
+* Physician form
  
 ### System Limitations    
  
