@@ -135,7 +135,7 @@ The rest of the document contains:
 | Prerequisites                    | None  | 
 | Successful completion conditions | Reminder successfully created  | 
 | Failure end conditions           |  Reminder failed to be created | 
-| Scenario major success           | <ol><li>Guest presses "Set Reminder" button</li><li>Fills all of the required parameters</li><li>Confirms reminder</li><li>Reminder created successfully</li></ol>  | 
+| Scenario major success           | <ol><li>User presses "Set Reminder" button</li><li>Fills all of the required parameters</li><li>Confirms reminder</li><li>Reminder created successfully</li></ol>  | 
 | Extensions ( errors )            | Connection problem with calendar app  | 
 
 <hr/>
@@ -145,17 +145,17 @@ The rest of the document contains:
 
 |  Subject  |   Description        |      
 |-----------|----------------------|
-| Scenario Name                    | Create Renovation Project |
-| Main Actor                       | Admin | 
-| Goal                             | Create project page with the project information and the assigned Team Manager | 
-| Scope                            | System, Admin User, Team Manager User | 
-| Description                      | Admin will fill out a Project Creation Form and Sumbit it to create a new Project in the system   | 
-| Trigger                          | Filling and Submitting a Project Creation Form  | 
-| Prerequisites                    | Must be logged in as an Admin User  | 
-| Successful completion conditions | Project was created and added to System  | 
-| Failure end conditions           | Missing required form parameters, Form failed to send  | 
-| Scenario major success           | <ol><li>Admin presses "Create New Project" button</li><li>Fills form with all the required parameters <ul><li>Address</li><li>Referrer</li><li>Required tools</li><li>Project duration estimation</li></ul></li><li>Submits Form</li><li>Form sent successfully</li><li>Loads Project Info page for review</li></ul>  | 
-| Extensions ( errors )            | Connection problem while submitting form  | 
+| Scenario Name                    | Querying General Health Tips |
+| Main Actor                       | Patient |
+| Goal                             | Query general information from the server |
+| Scope                            | Database | 
+| Description                      | The patient will query information from the database, to get general health tips   | 
+| Trigger                          | Querying Information | 
+| Prerequisites                    | None  | 
+| Successful completion conditions | Information was successfully retrieved from the server | 
+| Failure end conditions           | Information was not successfully retrieved from the server  | 
+| Scenario major success           | <ol><li>User presses "General Tips" button</li><li>Wait for server to connect <ul><li>Address</li><li>Referrer</li><li>Required tools</li><li>Project duration estimation</li></ul></li><li>Submits Form</li><li>Server connected successfully</li><li>Loads information to the screen</li></ul>  | 
+| Extensions ( errors )            | Connection problem while querying information from the server|
 
 ## User Stories 
 
