@@ -87,7 +87,9 @@ The application will be designed in Server-Client model
  * No file transfers
  * System access requires devices capable of running web applications (e.g. smartphones, laptops etc)
  
- 
+ * 
+ * Not saving personal information
+
 ### Performance and Reliability
  
  * User information will be accessible either to all registered users or only to site admin (depends on user preferences)
