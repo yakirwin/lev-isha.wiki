@@ -44,16 +44,6 @@ The application will allow women to better know how to take care of their health
 
 The user insert personal information as age, weight and height - using this information the application suggests them what exercise they should do, what physical tests to ask from the doctor, what food is good for them and some tips.
 
-### Documentation Parameters
- 
- * Amount of volunteers
- * Volunteers' details
- * Renovation project duration
- * Amount of money invested
- * What was renovated in the scope of the project
- * Renovation site address and details
- * Referrer to the renovation site
-
 ### Renovation Team Management
 
 * Team chat room - per renovation team
