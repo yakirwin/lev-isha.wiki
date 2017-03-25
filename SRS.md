@@ -4,7 +4,7 @@
 * Name: Project 'lev-isha'
 * Team
   * Yakir Winograd
-  * Yonathan Maimon
+  * Jonathan Maimon
   * Elchai Bentov
   * Avihu Harush
   * Tzlil Alfasi
@@ -30,7 +30,7 @@
     * [Use-case 1](#use-case-1)
     * [Use-case 2](#use-case-2)
   * [User Stories](#user-stories)
-  * [Other / Non-functioanl Requirements](#other--non-functioanl-requirements)
+  * [Other / Non-functional Requirements](#other--non-functioanl-requirements)
     * [Hardware Requirements](#hardware-requirements)
     * [Software Requirements](#software-requirements) 
     * [Additional Requirements](#additional-requirements)
@@ -41,9 +41,8 @@
 
 ### Goal
 
-The application will allow the organization to document and manage Renovation Projects in an easy, user-friendly and efficient way.
-
-In addition, the application will have an option to export data into an external file.
+The application will allow women to better know how to take care of their health.
+The user puts personal information as age, weight and height - using this information the application suggests them what exercise they should do, what physical tests to ask from the doctor, what food is good for them and some tips.
 
 ### Documentation Parameters
  
