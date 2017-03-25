@@ -190,6 +190,8 @@ The rest of the document contains:
 
 #### View a [Live Prototype](http://www.lev-isha.org/)
 
-![after_survey](https://i.imgur.com/Aqq7lx9.png)
-<hr/>
 ![survey](https://i.imgur.com/vIxQDDM.png)
+
+<hr/>
+
+![after_survey](https://i.imgur.com/Aqq7lx9.png)
