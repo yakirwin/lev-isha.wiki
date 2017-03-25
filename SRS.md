@@ -188,8 +188,7 @@ The rest of the document contains:
 
 ## Requirements Table (optional)
 
-#### SAMPLE PROJECT ALSO ADDED:
-#### View a [Live Prototype](https://project-hands.herokuapp.com)
+#### View a [Live Prototype](http://www.lev-isha.org/)
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/homepage-wireframe.png|Homepage Wireframe]]
 <hr/>
