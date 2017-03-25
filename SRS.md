@@ -190,7 +190,6 @@ The rest of the document contains:
 
 #### View a [Live Prototype](http://www.lev-isha.org/)
 
-[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/homepage-wireframe.png|Homepage Wireframe]]
+![after_survey](http://imgur.com/a/h8EAQ)
 <hr/>
-[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/profile-prototype.png|Profile Wireframe]]
- 
+![survey](http://imgur.com/a/89MlB)
