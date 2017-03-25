@@ -103,15 +103,14 @@ The rest of the document contains:
 
 ## Use Cases
  
-
 ### Actor and Stakeholder Table
 
 |   | Actor          | Interests | 
 |---|----------------|-----------|
-| 1 | Volunteer      | System signup, project signup | 
-| 2 | Team Manager   | Managing projects pool and assigning volunteers to projects | 
-| 3 | Owner          | Have his house/apartment renovated |  
-| 4 | Guest          | Can view homepage containing organization information and can send sign up form to become a volunteer |
+| 1 | Patient      | Systems primary user, can view health tips and edit personal info | 
+| 2 | Doctor   | Managing health information and tips | 
+| 3 | Admin          | The actual person to edit the database |  
+| 4 | Database          | Holds all information regarding health tips and information, NOT including personal info |
 
 <hr/>
 
@@ -127,17 +126,17 @@ The rest of the document contains:
 
 |Subject|Description|      
 |-------|-----------|
-| Scenario Name                    | Volunteer Sign-up |
-| Main Actor                       | Guest  | 
-| Goal                             | Request to join the organization as a volunteer  | 
-| Scope                            | Sign-up system  | 
-| Description                      | A Guest will be able to request to join the organization as a volunteer. To do so, he must fill out a sign-up form and wait for approval  | 
-| Trigger                          | Filling and Submitting a Sign-Up form  | 
+| Scenario Name                    | Setting up reminders |
+| Main Actor                       | Patient  | 
+| Goal                             | Set up reminders regarding future checkups  | 
+| Scope                            | Current Session, Calendar | 
+| Description                      | A patient will be able to set up reminders regarding future checkups for better time management and preventing the possibility of forgetting| 
+| Trigger                          | Setting up reminder | 
 | Prerequisites                    | None  | 
-| Successful completion conditions | Form sent for review by Admin/Manager  | 
-| Failure end conditions           | Missing required form parameters, Form failed to send  | 
-| Scenario major success           | <ol><li>Guest presses "Sign-Up" button</li><li>Fills form with all the required parameters</li><li>Submits Form</li><li>Form sent successfully</li><li>Show explanation that sign-up requires approval and takes time</li></ol>  | 
-| Extensions ( errors )            | Connection problem while submitting form  | 
+| Successful completion conditions | Reminder successfully created  | 
+| Failure end conditions           |  Reminder failed to be created | 
+| Scenario major success           | <ol><li>Guest presses "Set Reminder" button</li><li>Fills all of the required parameters</li><li>Confirms reminder</li><li>Reminder created successfully</li></ol>  | 
+| Extensions ( errors )            | Connection problem with calendar app  | 
 
 <hr/>
 
