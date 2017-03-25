@@ -161,8 +161,8 @@ The rest of the document contains:
 
 |   | User Story | Short Description |
 |---|--------------------|-----------|
-| 1 | Patient Usage    | As a Patient, i wish to use the application and view information that is relevant to me |
-| 2 | Admin | As Admin, i would like to change and update information on our server, as dictated by our doctors |
+| 1 | Patient Usage    | As a Patient, I wish to use the application and view information that is relevant to me |
+| 2 | Admin | As an Admin, I would like to change and update information on our server, as dictated by our doctors |
 | 3 | Security           | All the personal information will not be sent over the internet, and will be saved locally |
 
 <hr/>
