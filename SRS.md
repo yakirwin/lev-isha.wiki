@@ -126,7 +126,7 @@ The rest of the document contains:
 
 |Subject|Description|      
 |-------|-----------|
-| Scenario Name                    | Setting up reminders |
+| Scenario Name                    | Setting Up Reminders |
 | Main Actor                       | Patient  | 
 | Goal                             | Set up reminders regarding future checkups  | 
 | Scope                            | Current Session, Calendar | 
