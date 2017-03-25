@@ -11,7 +11,6 @@
 
 
 ### Related Documents
-* [Statement of Work](https://github.com/Nexxado/ProjectHands/raw/master/documents/Statement.of.Work.pdf)
 * [Project Inception](../wiki/Inception)
 
 ### Prototype & Risk Status 
