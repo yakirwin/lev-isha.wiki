@@ -41,7 +41,6 @@
 ### Goal
 
 The developed application will allow women to better know how to take care of their health.
-
 The user will provide some personal information such as as age, weight and height - using this information the application will suggest which exercise should be taken, which physical examinations to ask for, what food is good for them and some other general health tips.
 
 ### Renovation Team Management
@@ -119,7 +118,7 @@ The rest of the document contains:
 
 ### Main Use-case Diagrams 
 
-[[https://github.com/yakirwin/lev-isha/blob/master/raw_materials/use_case1.png?raw=true]]
+![UseCase](https://github.com/yakirwin/lev-isha/blob/master/raw_materials/use_case1.png?raw=true)
 
 <hr/>
 
@@ -163,9 +162,9 @@ The rest of the document contains:
 
 |   | User Story | Short Description |
 |---|--------------------|-----------|
-| 1 | Volunteer Login    | As a Volunteer, i wish to log into the system and view the projects im assigned to. |
-| 2 | Create New Project | As Admin, i would like to create a new project info page to represent a renovation project that was referred to me. |
-| 3 | Security           | All the personal information will be protected by a login system |
+| 1 | Patient Usage    | As a Patient, i wish to use the application and view information that is relevant to me |
+| 2 | Admin | As Admin, i would like to change and update information on our server, as dictated by our doctors |
+| 3 | Security           | All the personal information will not be sent over the internet, and will be saved locally |
 
 <hr/>
 
@@ -187,6 +186,7 @@ The rest of the document contains:
 * Protect sensitive user information (does not store user data on the cloud)
 
 ## User Interface Prototype
+*Under Construction
 
 ## Requirements Table (optional)
 
