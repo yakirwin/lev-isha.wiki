@@ -173,12 +173,7 @@ The rest of the document contains:
 ## Other / Non-functioanl Requirements
 
 ### Environmental / Software Requirements
-* MongoDB
-* ExpressJS
-* AngularJS
-* NodeJS
-* Twitter Bootstrap
-* Web Development IDE (e.g. Brackets, Atom, Webstorm)
+* Android Studio
 
 ### Hardware Requirements
 * Server
@@ -186,14 +181,14 @@ The rest of the document contains:
 
 ### Additional Requirements
 * User friendly interface
-* Protect sensitive user information
-* Data export to external file
+* Easy to use for non-technical audience
+* Protect sensitive user information (does not store user data on the cloud)
 
 ## User Interface Prototype
 
 ## Requirements Table (optional)
 
-#### sample project also added:
+#### SAMPLE PROJECT ALSO ADDED:
 #### View a [Live Prototype](https://project-hands.herokuapp.com)
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/homepage-wireframe.png|Homepage Wireframe]]
