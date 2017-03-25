@@ -119,15 +119,15 @@ The rest of the document contains:
 
 ### Main Use-case Diagrams 
 
-[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/main-use-case-diagram.updated.png|alt=main-uc-diagram]]
+[[https://github.com/yakirwin/lev-isha/blob/master/raw_materials/use_case1.png?raw=true]]
 
 <hr/>
 
 
 ### Use-Case 1 
 
-|  Subject  |   Description        |      
-|-----------|----------------------|-------|
+|Subject|Description|      
+|-------|-----------|
 | Scenario Name                    | Volunteer Sign-up |
 | Main Actor                       | Guest  | 
 | Goal                             | Request to join the organization as a volunteer  | 
@@ -146,7 +146,7 @@ The rest of the document contains:
 ### Use-Case 2 
 
 |  Subject  |   Description        |      
-|-----------|----------------------|-------|
+|-----------|----------------------|
 | Scenario Name                    | Create Renovation Project |
 | Main Actor                       | Admin | 
 | Goal                             | Create project page with the project information and the assigned Team Manager | 
@@ -170,6 +170,9 @@ The rest of the document contains:
 <hr/>
 
 ## Other / Non-functioanl Requirements
+* Lightweight
+* Ease of use
+* Secure
 
 ### Environmental / Software Requirements
 * Android Studio
