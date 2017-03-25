@@ -71,19 +71,15 @@ The application will be designed in Server-Client model
 * Physician form
  
 ### System Limitations    
- 
- * No money transfers (e.g. buying tools and construction materials)
- * No file transfers
  * System access requires devices capable of running web applications (e.g. smartphones, laptops etc)
- 
- * 
- * Not saving personal information
+ * Supports only android OS
+ * Can't save personal information
 
 ### Performance and Reliability
  
- * User information will be accessible either to all registered users or only to site admin (depends on user preferences)
- * The application will be optimized for mobile devices as well as desktop/laptop computers
-
+ * The application would be light
+ * The application will be optimized for mobile devices only (android app)
+ * The application would be consistent with the given information
 <hr/>
 
 ## Glossary
