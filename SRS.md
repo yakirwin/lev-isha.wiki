@@ -40,9 +40,9 @@
 
 ### Goal
 
-The application will allow women to better know how to take care of their health.
+The developed application will allow women to better know how to take care of their health.
 
-The user insert personal information as age, weight and height - using this information the application suggests them what exercise they should do, what physical tests to ask from the doctor, what food is good for them and some tips.
+The user will provide some personal information such as as age, weight and height - using this information the application will suggest which exercise should be taken, which physical examinations to ask for, what food is good for them and some other general health tips.
 
 ### Renovation Team Management
 
@@ -66,14 +66,14 @@ The application will be designed in Server-Client model
 
 ### Front-End
 
-* User insert private information
+* User provide private information
 * Tips regarding: health care, diet, fitness etc
 * Physician form
  
 ### System Limitations    
  * System access requires devices capable of running web applications (e.g. smartphones, laptops etc)
  * Supports only android OS
- * Can't save personal information
+ * Can't send personal information over the internet
 
 ### Performance and Reliability
  
@@ -87,10 +87,9 @@ The application will be designed in Server-Client model
 
 |    |  Term  |  Description | 
 |----|----------------|-------|
-| 1  | Volunteer  | A user with permission to join projects | 
-| 2 | Team Manager  |  A user with all of volunteer's permissions as well as permissions to assign volunteers to project and updated project info | 
-| 3 | Renovation Site |  Address and Info of the project site | 
-| 4 | Owner |  Owner of the apartment/building of the renovation site  | 
+| 1 | Patient | A user who can connect to the application with the goal of receiving information | 
+| 2 | Doctor  | A user who is authorized of editing the server-side stored information regarding health |
+| 3 | Admin |  A user who in practice can edit the server stored information | 
 
 <hr/>
 
