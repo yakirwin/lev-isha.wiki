@@ -87,7 +87,7 @@ The rest of the document contains:
 * User Stories
 * Other / Non-functioanl Requirements
 * User Interface Prototype
-* Requirements Table **(optional)**
+
 
 ## Use Cases
  
@@ -175,7 +175,6 @@ The rest of the document contains:
 ## User Interface Prototype
 *Under Construction
 
-## Requirements Table (optional)
 
 #### View a [Live Prototype](http://www.lev-isha.org/)
 
