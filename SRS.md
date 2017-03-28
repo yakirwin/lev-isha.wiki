@@ -43,16 +43,6 @@
 The developed application will allow women to better know how to take care of their health.
 The user will provide some personal information such as as age, weight and height - using this information the application will suggest which exercise should be taken, which physical examinations to ask for, what food is good for them and some other general health tips.
 
-### Renovation Team Management
-
-* Team chat room - per renovation team
-    * Pin important information
-    * Allow private messages ("Whisper")
-* Team members' RSVP status
-* Task list management and task assignment
-* Required tools list
-* Project schedule
-
 <hr/>
 
 ## Scope
