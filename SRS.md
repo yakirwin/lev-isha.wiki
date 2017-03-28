@@ -60,12 +60,10 @@ The application will be designed in Server-Client model
 * Physician form
  
 ### System Limitations    
- * System access requires devices capable of running web applications (e.g. smartphones, laptops etc)
  * Supports only android OS
- * Can't send personal information over the internet
+ * Can't save personal information due to patient confidentiality
 
 ### Performance and Reliability
- 
  * The application would be light
  * The application will be optimized for mobile devices only (android app)
  * The application would be consistent with the given information
