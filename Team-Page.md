@@ -16,8 +16,11 @@
 Our team is highly diverse, it's easily visible that our group consist of male and female individuals, that work as one coherent unit to achieve a common goal.
 this project is created, developed and produced by a multicultural team of various religious faiths and beliefs.
 each and every member of our team is of different origin and ethnicity.
-additionally, our team members live all across Jerusalem, and additional member living in ma'ale adumim.
-each and every member of our group is a B.Sc student in software engineering.
+additionally, our team members live all across Jerusalem, from "Har Homa" to "Ma'ale Adumim" (the outskirts of jerusalem).
+each and every member of our group is a B.Sc student in software engineering at Azrieli JCE.
+Our age ranges from 24 to 26 and each is from a different background.
+Half of us are believers and half are atheists.
+Every member has his strengths and weaknesses, and its our duty to emphasize and leverage each and every strength, those that have strong design sense would take care of the more "Creative" tasks, while the others would create the algorithms and design the applications code.
 
 ## Client
 - Client: Hadassah Ein-Kerem
