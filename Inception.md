@@ -32,12 +32,11 @@ Iteration 4 => Adding additional features, given we had left enough time
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 2 | New Team | Low | Diversity will help us overcome problems |
-| 3 | Machines Breaking | High | Back up all the data |
-| 4 | Development took longer than expected | Medium | Weekly meetings about where we stand (development wise) and if needed, do less functionalities with the costumer approval |
-| 5 | Time Shortage | Medium | Coordinate expectations with the client as to this project's scope and our capabilities regarding our available time, it's important to be realistic as to what we can achieve in our short time. |
-| 6 | Lack of coordination between group members | Medium | clear distribution Of work between group members while keeping a healthy communication between us |
-| 7 | The client is unsure of what he wants | Medium | write a program as modular as possible to enable future changes easily, also create a somewhat functional prototype to present to the client as soon as possible |
+| 2 | Machines Breaking | High | Back up all the data |
+| 3 | Time Shortage | Medium | Coordinate expectations with the client as to this project's scope and our capabilities regarding our available time, it's important to be realistic as to what we can achieve in our short time. |
+| 4 | Lack of coordination between group members | Medium | clear distribution Of work between group members while keeping a healthy communication between us |
+| 5 | The client is unsure of what he wants | Medium | write a program as modular as possible to enable future changes easily, also create a somewhat functional prototype to present to the client as soon as possible |
+| 6 | Lack of backend support | High | coordinating expectations with the client, making sure they understand what needs to be done to keep the application running well after the end of development |
 
 ## Development
 
