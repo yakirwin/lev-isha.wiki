@@ -176,7 +176,7 @@ The rest of the document contains:
 *Under Construction
 
 
-#### View a [Live Prototype](http://www.lev-isha.org/)
+#### View a [Live Prototype](http://www.lev-isha.org/health_recommendations_app/)
 
 ![survey](https://i.imgur.com/vIxQDDM.png)
 
