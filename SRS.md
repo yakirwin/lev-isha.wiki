@@ -14,6 +14,9 @@
 * [Project Inception](../wiki/Inception)
 
 ### Prototype & Risk Status 
+[Prototype](http://www.lev-isha.org/health_recommendations_app/)
+
+[Risks](https://github.com/yakirwin/lev-isha/wiki/Inception#risk-management)
 
 <hr/>
 
