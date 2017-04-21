@@ -54,8 +54,4 @@ The application will access the phones memory only when absolutely needed, as it
 * Response time
 * Security
 
-#### Security
-
-### Initial Test Plan (optional)
-
 ### Wireframes
