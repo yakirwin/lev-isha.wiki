@@ -42,6 +42,17 @@ The application will access the phones memory only when absolutely needed, as it
 ### Persistence
 
 ### Non-functional Requirements
+* Accessibility
+* Documentation
+* Efficiency
+* Fault tolerance
+* Maintainability
+* Modifiability
+* Privacy
+* Performance
+* Portability
+* Response time
+* Security
 
 #### Security
 
