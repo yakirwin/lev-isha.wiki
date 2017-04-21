@@ -13,11 +13,31 @@
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-### Deployment Diagrams
-
-### CRC Cards & Class Diagrams
-
 ### Behaviour : Sequence and/or State Diagrams
+
+<p align="center">
+<img align="center" src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/sequence_ex1.png?raw=true"/></p>
+
+### Description
+As can be seen, all connections to the server are stateless (resembles HTTP server-client communication) as it greatly increase system responsiveness.
+
+<p align="center">
+<img align="center" src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/sequence_ex2.png?raw=true"/></p>
+
+### Description
+Same with the first sequence diagram, all connections are stateless.
+
+<p align="center">
+<img align="center" src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/sequence_ex3.png?raw=true"/></p>
+
+### Description
+All android services are generalized through intents to decrease dependencies of specific apps and features.
+
+<p align="center">
+<img align="center" src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/sequence_ex4.png?raw=true"/></p>
+
+### Description
+The application will access the phones memory only when absolutely needed, as it's a "resource hog".
 
 ### Persistence
 
