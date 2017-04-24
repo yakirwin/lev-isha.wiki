@@ -2,8 +2,13 @@
 
 
 ## Iteration Goals
+This iteration will set light to the prototype of our app. It will start an opening screen and basic buttons.
+The goal of this iteration is to have a basic concept of the final product and to start "getting into business".
 
 ## Team Roles
+Our team is dynamic and different issues are assigned on a base of "as needed". 
+The representative for any issue with the client, outside personal etc is Yakir Winograd.
+
 
 ## Task Management
 #### links to [issues](https://github.com/yakirwin/lev-isha/milestone/1) and [main board](https://github.com/yakirwin/lev-isha/projects/1)
