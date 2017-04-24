@@ -2,7 +2,14 @@
 
 ## Introduction Document Goals
 This document will outline in detail the software architecture and design for the Project 'Lev isha' android application. This document will provide several views of the system's design in order to facilitate communication and understanding of the system. It intends to capture and convey the significant architectural and design decisions that have been made for this project.
+
 ### Main Product Features & Capabilities
+* User friendly - The app would be easy to use and intuitive, even for the elderly.
+* Similar GUI to the one already implemented in their website.
+* Flexible code - code is organised such is that it's easy to manipulate it later and it's simple enough to add features as needed.
+* Automatic updates, built in the system settings.
+* Medical information is secured
+
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
