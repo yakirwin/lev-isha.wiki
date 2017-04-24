@@ -14,7 +14,7 @@ This document will outline in detail the software architecture and design for th
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
 - [[user manual]]
-- [[sds]]
+- [[SRS]]
 - [[SDS Review Summary]]
 
 ## UML Modeling
