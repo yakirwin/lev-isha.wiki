@@ -70,5 +70,3 @@ Also, options file in the app would be maintained and changed as needed.
 * Portability
 * Response time
 * Security
-
-### Wireframes
