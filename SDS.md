@@ -7,8 +7,8 @@ This document will outline in detail the software architecture and design for th
 * **User friendly** - The app would be easy to use and intuitive, even for the elderly.
 * **Similar GUI** to the one already implemented in their website.
 * **Flexible code** - code is organised such is that it's easy to manipulate it later and it's simple enough to add features as needed.
-* **Automatic updates**, built in the system settings.
-* **Medical information** is secured
+* **Automatic updates** - built in the system settings.
+* **Medical information** - is secured
 
 
 ## Related Documentation
