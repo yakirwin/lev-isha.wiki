@@ -15,7 +15,16 @@ The representative for any issue with the client, outside personal etc is Yakir 
 #### Total Estimation
 The protoype work as began in the previous month. We estimate the prototype and ZFR missions length to be at 10 hours.
 #### Screen shots
+<p align="center">
+view when opening the app:
+<br />
+<img align="center" src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/opening_screen.png?raw=true"/>
+<br />
+view of the first screen after app loading:
+<br />
+<img align="center" src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/first_screen.png?raw=true"/></p>
 
+***
 
 ## Documentation
 Relevant docs. diagrams
