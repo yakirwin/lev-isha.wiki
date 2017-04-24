@@ -13,7 +13,9 @@ The representative for any issue with the client, outside personal etc is Yakir 
 ## Task Management
 #### links to [issues](https://github.com/yakirwin/lev-isha/milestone/1) and [main board](https://github.com/yakirwin/lev-isha/projects/1)
 #### Total Estimation
+The protoype work as began in the previous month. We estimate the prototype and ZFR missions length to be at 10 hours.
 #### Screen shots
+
 
 ## Documentation
 Relevant docs. diagrams
