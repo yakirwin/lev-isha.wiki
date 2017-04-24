@@ -1,4 +1,3 @@
-# User Manual
 ## Table of Content
 1. Getting Started
 2. How to Use
