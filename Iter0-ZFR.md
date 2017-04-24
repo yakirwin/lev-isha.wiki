@@ -6,7 +6,7 @@
 ## Team Roles
 
 ## Task Management
-#### links to [issues](https://github.com/yakirwin/lev-isha/milestone/1) and boards
+#### links to [issues](https://github.com/yakirwin/lev-isha/milestone/1) and [main board](https://github.com/yakirwin/lev-isha/projects/1)
 #### Total Estimation
 #### Screen shots
 
