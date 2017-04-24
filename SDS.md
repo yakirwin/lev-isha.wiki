@@ -54,6 +54,9 @@ The application will access the phones memory only when absolutely needed, as it
 ***
 
 ### Persistence
+System data is stored in one specially generated file inside a local folder in the app. 
+Also, options file in the app would be maintained and changed as needed.
+
 
 ### Non-functional Requirements
 * Accessibility
