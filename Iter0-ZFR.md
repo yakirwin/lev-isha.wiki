@@ -24,8 +24,6 @@ _view when opening the app:_
 </kbd>
 <br />
 <br />
-<br />
-<br />
 _view of the first screen after app loading:_
 <br />
 <kbd>
