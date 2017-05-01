@@ -32,11 +32,12 @@ Iteration 4 => Adding additional features, given we had left enough time
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 2 | Machines Breaking | High | Back up all the data |
-| 3 | Time Shortage | Medium | Coordinate expectations with the client as to this project's scope and our capabilities regarding our available time, it's important to be realistic as to what we can achieve in our short time. |
-| 4 | Lack of coordination between group members | Medium | clear distribution Of work between group members while keeping a healthy communication between us |
-| 5 | The client is unsure of what he wants | Medium | write a program as modular as possible to enable future changes easily, also create a somewhat functional prototype to present to the client as soon as possible |
-| 6 | Lack of backend support | High | coordinating expectations with the client, making sure they understand what needs to be done to keep the application running well after the end of development |
+| 2 | Machines Breaking | High | Back up all data & progress [here](https://github.com/yakirwin/lev-isha) |
+| 3 | Time Shortage | Medium | Expectations management with the client along the way, maintainance of realistic goals |
+| 4 | Lack of coordination between group members | Medium | Clear distribution Of work between group members while keeping a healthy communication between us, weekly check of status |
+| 5 | Client lack of confidence in his desires and needs | Medium | We'll start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible |
+| 6 | Lack of back-end support | High | Expectations management with the client, making sure they understand what needs to be done to keep the application running well after the end of development |
+| 7 | Needs changed | High | Expectations management with the client, building a modular app so feasible changes could occur |
 
 ### Development
 
