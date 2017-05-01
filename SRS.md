@@ -14,9 +14,19 @@
 * [Project Inception](../wiki/Inception)
 
 ### Prototype & Risk Status 
-[Prototype](http://www.lev-isha.org/health_recommendations_app/)
+[Prototype](https://github.com/yakirwin/lev-isha/tree/master/lev-isha)
 
-[Risks](https://github.com/yakirwin/lev-isha/wiki/Inception#risk-management)
+## Risks
+|   | Risk | Severity | Response |
+|---|------|----------|----------|
+| 1 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 2 | Machines Breaking | High | Back up all data & progress [here](https://github.com/yakirwin/lev-isha) |
+| 3 | Time Shortage | Medium | Expectations management with the client along the way, maintainance of realistic goals |
+| 4 | Lack of coordination between group members | Medium | Clear distribution Of work between group members while keeping a healthy communication between us, weekly check of status |
+| 5 | Client lack of confidence in his desires and needs | Medium | We'll start with very clear work plan and write a program as modular as possible to enable future changes easily. Also, we'll create a prototype to present to the client as soon as possible |
+| 6 | Lack of back-end support | High | Expectations management with the client, making sure they understand what needs to be done to keep the application running well after the end of development |
+| 7 | Needs changed | High | Expectations management with the client, building a modular app so feasible changes could occur |
+
 
 <hr/>
 
