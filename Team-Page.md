@@ -13,14 +13,12 @@
 <img src="https://avatars3.githubusercontent.com/u/26070514?v=3&s=400" alt="Tzlil Alfasi" width="100" height="100">
 
 ## Team Diversity
-Our team is highly diverse, it's easily visible that our group consist of male and female individuals, that work as one coherent unit to achieve a common goal.
-this project is created, developed and produced by a multicultural team of various religious faiths and beliefs.
-each and every member of our team is of different origin and ethnicity.
-additionally, our team members live all across Jerusalem, from "Har Homa" to "Ma'ale Adumim" (the outskirts of jerusalem).
-each and every member of our group is a B.Sc student in software engineering at Azrieli JCE.
-Our age ranges from 24 to 26 and each is from a different background.
-Half of us are believers and half are atheists.
-Every member has his strengths and weaknesses, and its our duty to emphasize and leverage each and every strength, those that have strong design sense would take care of the more "Creative" tasks, while the others would create the algorithms and design the applications code.
+Our team is highly diverse, it consist of male and female individuals that work as one coherent unit to achieve a common goal.
+We are a multicultural team of various religious faiths and beliefs.
+each and every member of our team is of different origin and ethnicity (Ashkenazim & Mizrachim, Europeans Middle-Easterners and Russians).
+Additionally, we live at different places which have different life styles and behaviors, from "Har-Homa" to "Ma'ale-Adumim".
+To encourage new, unique and different ideas we created this team while half of us are believers and the other half is all across of the non-believing type.
+Every member has his strengths and weaknesses and its our duty and goal to emphasize and leverage each and every strength. We can and we will utilize our differences for this project. Those that have strong design sense would focus more on the "creative" tasks, while the others would focus more on other tasks etc.
 
 ## Client
 - Client: Hadassah Ein-Kerem
