@@ -1,5 +1,9 @@
 # Iteration 0 - Zero Feature Release
 
+## Relevant links
+- [issues](https://github.com/yakirwin/lev-isha/milestone/1)
+- [main board](https://github.com/yakirwin/lev-isha/projects/1)
+- [prototype](https://github.com/yakirwin/lev-isha/tree/master/lev-isha)
 
 ## Iteration Goals
 This iteration will set light to the prototype of our app. It features a splash screen and basic main menu layout with the appropriate buttons.
@@ -10,8 +14,6 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 The representative regrading professional inquires in front of our organization is Yakir Winograd.
 
 ## Task Management
-links to [issues](https://github.com/yakirwin/lev-isha/milestone/1), [main board](https://github.com/yakirwin/lev-isha/projects/1) and [prototype](https://github.com/yakirwin/lev-isha/tree/master/lev-isha).
-
 #### Total Estimation
 The protoype work as began in the previous month. We estimate the prototype and ZFR missions length to be at 10 hours.
 
