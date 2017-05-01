@@ -38,7 +38,7 @@ Iteration 4 => Adding additional features, given we had left enough time
 | 5 | The client is unsure of what he wants | Medium | write a program as modular as possible to enable future changes easily, also create a somewhat functional prototype to present to the client as soon as possible |
 | 6 | Lack of backend support | High | coordinating expectations with the client, making sure they understand what needs to be done to keep the application running well after the end of development |
 
-## Development
+### Development
 
 We'll develop the requested app using Android Studio IDE, and it will be tested on multiple devices, both virtual and physical. The database in question will be the one that the hospital uses as we have little to no influence over that parameter.
 
