@@ -42,6 +42,8 @@
 
 ## Introduction
 
+After a brief research "Hadassah-Ein-Kerem" hospital women department concluded that one of the main problems that effect the women that attend their clinic is medical awareness and ambiguity, and thus they decided that its due time to create a website where women could insert their personal data and details about their habits to get somewhat appropriate recommendations regarding health and periodic checkups. Those results, however, were not tailor made for each and every individual that used their site, and so they reached us in an attempt to compose an android app that will be more up-front and personal, with a more coherent user-experience and results that are tailored for each user.
+
 ### Goal
 
 The developed application will allow women to better know how to take care of their health.
