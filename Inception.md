@@ -42,17 +42,17 @@ Iteration 4 => Adding additional features, given we had left enough time
 
 We'll develop the requested app using Android Studio IDE, and it will be tested on multiple devices, both virtual and physical. The database in question will be the one that the hospital uses as we have little to no influence over that parameter.
 
-### Tools
-Android Studio IDE 
+## Tools
+[Android Studio IDE](https://developer.android.com/studio/index.html)
 
-### Deployment
-https://www.heroku.com/
+## Deployment
+[Heroku](https://www.heroku.com/)
 
-### Version Control
-This github repository
+## Version Control
+[git](https://git-scm.com/) and [github](https://github.com/yakirwin/lev-isha)
 
-### Coding Convention
-https://source.android.com/source/code-style.html#java-style-rules
+## Coding Convention
+[Google's android coding convention](https://source.android.com/source/code-style.html#java-style-rules)
 
 ### Initial Architecture
 
