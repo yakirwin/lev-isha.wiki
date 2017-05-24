@@ -1,8 +1,20 @@
 # Iteration 1 - Minimum Viable Product
 
+##Iteration Goals
 In this iteration we will focus majorly on 2 things, the abstract classes, interfaces and APIs
 of our application, and the base features graphical user interface (GUI).
 
+##Team Roles
+Our team is dynamic and issues are assigned on "as needed"-basis.
+
+## Relevant links
+- [issues](https://github.com/yakirwin/lev-isha/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%201%20-%20MVP%22%20)
+- [main board](https://github.com/yakirwin/lev-isha/projects/1)
+- [source code of current app](https://github.com/yakirwin/lev-isha/tree/master/lev-isha)
+
+## Task Management
+#### Total Estimation
+We estimate the work length to be at 3 weeks.
 
 #### Abstract classes and APIs:
 - Personal Profile - this class will represent the users personal profile, with
@@ -51,3 +63,28 @@ The main menu will include the following options:
 #### Additional requirements:
 - When the user first boot up the application the app should advice the user
 to set up her personal profile.
+
+***
+
+## Meetings Summaries
+We consulted with the client and showed them the current product. We explained them how to install the app and what we have done. Their response as been summarized (it is a mixture of phone calls, meetings and mails) here (translated from Hebrew):
+
+"Thank you all very much! looks great, exciting to see!
+I am attaching the current up to date logo for you to change.
+A few ideas:
+Could you insert Hanny Nahmias picture in the main app page?
+could you change the background? maybe something more blue or Bordeaux?
+In the data insertion - it is written to insert height in centimeters but our system accepts meters (it just don't calculate BMI), could you add error for wrong data input range?
+As for family background, when inserting data in the website it shows extra info explaining what is the meaning of it - is there a possibility to add it?
+Why have you added the name? Is it applicable anywhere?
+In the checklist - could you make the window for doctor visit date insert the date straight away?
+Again, Thank you very much for all the work!!!".
+
+Throughout the exchange we have added the new requirements and implemented new solutions as appropriate, for more checkout the issues link.
+
+## Retrospective
+
+### Process, Methods & Tools
+We used Android Studio, developed as a team around 1 main computer which is strong enough to run the IDE smoothly. Planned our next assignment then prosecuted it.
+
+## Next [Iter2-AOFF](https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF) Planning
