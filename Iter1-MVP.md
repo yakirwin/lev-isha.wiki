@@ -1,10 +1,10 @@
 # Iteration 1 - Minimum Viable Product
 
-##Iteration Goals
+## Iteration Goals
 In this iteration we will focus majorly on 2 things, the abstract classes, interfaces and APIs
 of our application, and the base features graphical user interface (GUI).
 
-##Team Roles
+## Team Roles
 Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Relevant links
