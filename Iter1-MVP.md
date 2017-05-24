@@ -80,7 +80,7 @@ Why have you added the name? Is it applicable anywhere?
 In the checklist - could you make the window for doctor visit date insert the date straight away?
 Again, Thank you very much for all the work!!!".
 
-Throughout the exchange we have added the new requirements and implemented new solutions as appropriate, for more checkout the issues link.
+Throughout the exchange we have added the new requirements and implemented new solutions as appropriate, for more checkout the [issues](https://github.com/yakirwin/lev-isha/wiki/Iter1-MVP#relevant-links) link.
 
 ## Retrospective
 
