@@ -85,6 +85,10 @@ Throughout the exchange we have added the new requirements and implemented new s
 ## Retrospective
 
 ### Process, Methods & Tools
-We used Android Studio, developed as a team around 1 main computer which is strong enough to run the IDE smoothly. Planned our next assignment then prosecuted it.
+We used Android Studio as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Android Studio is a resource hog program).
+
+### Client Feedback
+After we received our clients response regarding the apps initial version we implemented the more trivial tasks such
+as color changes and text while other changes regarding additional functionality we added to our iteration 2, while emphasis the fact that some of there feature are not guaranteed to be ready in time, and such will be marked as optional.
 
 ## Next [Iter2-AOFF](https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF) Planning
