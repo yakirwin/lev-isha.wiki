@@ -22,14 +22,22 @@ We estimate the work length to be at 3 weeks.
 of various events such as doctor inspections, reminders, etc.
 this API will not have any hand-written gui as (obviously) the only graphical hints
 that the user will have is the notification itself which ties to the android OS.
-
+- Create class that would be able to use the phones microphone in order to record
+the doctors meeting.
 
 #### Components Graphical User Interfaces (GUIs):
-
+- Create a screen that would show all of the recordings that the user had taken
+with the ability to sent the recordings via E-Mail.
+- Create a new screen that would show explanation regarding blood test results with
+links to appropriate resources.
 
 #### Additional requirements:
 - Create graphical clues ( implement as arrows) which hints the any long page can be rolled down.
 - Finishing to translate the application.
+- Change apps color scheme.
+- Add boundary to the personal profile fields.
+- Remove the ability to add and delete personal profile entries, while also removing the last name field.
+
 
 ***
 
