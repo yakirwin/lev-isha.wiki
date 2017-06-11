@@ -42,7 +42,7 @@ links to appropriate resources.
 ***
 
 ## Meetings Summaries
-We have yet to conduct a meeting regarding this iteration.
+We re-designed the app according to the client review. Refined the checklist activity, record capabilities, screen and editing, notifications and overhaul enhancement of the application. We added needed translation, fixed bugs and tested on variety of android devices. Updated the app to support android O (android 8) while making sure the app can't be displayed in landscape in landscape mode. 
 
 ## Retrospective
 
