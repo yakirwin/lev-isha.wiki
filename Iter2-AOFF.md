@@ -62,13 +62,13 @@ there are a few things that could be fixed:
 
 4. Smoking - the question in the window should be: 'do you smoke?'
 
-5. 
+5. There is the need for some kind of a button in the personal profile that instructs about ending/saving, or going back. In general there should be some kind of a button in all of the pages, if possible.
 
-6.
+6. Doctor appointment - is it possible for the event name that is saved in the diary to be the doctor name?
 
-7.
+7. Is it possible to add an option to save the 'before doctors appointment' page and work on a new page? What happens  if I want to schedule two doctors appointments or more? same for the 'after the doctors appointments' - the pages should stay so it would be possible to search them later.
 
-8.
+8. The application doesn't allow me to record, when I press the record a pop up message says 'No microphone found'.
 
 9.
 
