@@ -50,6 +50,38 @@ We have yet to conduct a meeting regarding this iteration.
 We used Android Studio as our main developing environment. Each of us writes his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Android Studio is a resource hog program).
 
 ### Client Feedback
-Not yet displayed to the client.
+"Thanks very much!! looks great!
+
+there are a few things that could be fixed:
+
+1. In the profile: instead of private name - name. Instead of weight, write: weight in KG. Instead of height: height in CM. In the error message of the height, instead of writing the appropriate range you should write: 'please enter your height in CM, for example 165'. Could you show in the profile view a view that would emphasize the need to fill the field?
+
+2. Why next to the categories there is the digit '0'? Could you show a different icon?
+
+3. In choosing the age - the year choosing is not intuitive. Is there a different way?
+
+4. Smoking - the question in the window should be: 'do you smoke?'
+
+5. 
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13. 
+
+We can talk about those thinks on the phone if something isn't clear.
+
+Thanks again!!!"
 
 ## Next [Itere-AONF](https://github.com/yakirwin/lev-isha/wiki/Iter3-AONF) Planning
