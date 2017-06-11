@@ -70,15 +70,15 @@ there are a few things that could be fixed:
 
 8. The application doesn't allow me to record, when I press the record a pop up message says 'No microphone found'.
 
-9.
+9. Blood test results - the page text isn't in the right order. The first line should be the explanation on the entry + recommended entry. Line underneath should be "what is cholesterol..." and so on and so forth, with the link next to it. You can try to bold the first line and the second will be with just inclined font.  Mg and alike should be with apostrophe (note: relevant only in Hebrew of course).
 
-10.
+10. In the birthday reminder there should be a space between congratulations and the name. In addition - the message pops up in my phone so that I see only part of the text. When I click the message it takes me straight to the app and the message disappears, so that I never see the full message.
 
-11.
+11. Is it possible for the desktop icon to look differently? And for it to be called "Lebriutech" (for you health)?.
 
-12.
+12. Is it possible for Hanny to also appear in the main page (we asked in the past, is it possible?)?
 
-13. 
+13. Do we need an app description for the app store (play store)? 
 
 We can talk about those thinks on the phone if something isn't clear.
 
