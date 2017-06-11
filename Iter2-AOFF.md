@@ -42,9 +42,10 @@ links to appropriate resources.
 ***
 
 ## Meetings Summaries
-We re-designed the app according to the client review. Refined the checklist activity, record capabilities, screen and editing, notifications and overhaul enhancement of the application. We added needed translation, fixed bugs and tested on variety of android devices. Updated the app to support android O (android 8) while making sure the app can't be displayed in landscape in landscape mode. 
+We kept connected with the client all throughout the iteration, mainly by mail and phone. See (client feedback)[https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF#Client Feedback] for further iformation.
 
 ## Retrospective
+We re-designed the app according to the client review. Refined the checklist activity, record capabilities, screen and editing, notifications and overhaul enhancement of the application. We added needed translation, fixed bugs and tested on variety of android devices. Updated the app to support android O (android 8) while making sure the app can't be displayed in landscape in landscape mode. 
 
 ### Process, Methods & Tools
 We used Android Studio as our main developing environment. Each of us writes his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Android Studio is a resource hog program).
