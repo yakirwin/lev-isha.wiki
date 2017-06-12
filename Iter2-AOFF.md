@@ -45,12 +45,12 @@ We estimate the work length to be at 3 weeks.
 
 #### Screenshots
 Project Management Board - Iteration 2 - start:
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="600" height="300" /></p>
 
 Project Management Board - Iteration 2 - conclusion:
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="600" height="300" /></p>
 
 ***
 
@@ -62,28 +62,28 @@ We re-designed the app according to the client review. Refined the checklist act
 
 ### Screenshot from the end of the iteration
 #### Main Manu
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/1.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/1.png?raw=true" width="290" height="510" /></p>
 
 #### Personal Profile
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/2.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/2.png?raw=true" width="290" height="510" /></p>
 
 #### Records Screen
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/3.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/3.png?raw=true" width="290" height="510" /></p>
 
 #### The "Preparation To The Doctor" Screen
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/4.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/4.png?raw=true" width="290" height="510" /></p>
 
 #### The "At The Doctor" Screen
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/5.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/5.png?raw=true" width="290" height="510" /></p>
 
 #### Blood Test Result Screen
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/6.png?raw=true" width="700" height="300" /></p>
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/6.png?raw=true" width="290" height="510" /></p>
 
 ### Process, Methods & Tools
 We used Android Studio as our main developing environment. Each of us writes his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Android Studio is a resource hog program).
