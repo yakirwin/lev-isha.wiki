@@ -46,11 +46,11 @@ We estimate the work length to be at 3 weeks.
 #### Screenshots
 Project Management Board - Iteration 2 - start:
 <p align="left">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="600" height="300" /></p>
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="700" height="280" /></p>
 
 Project Management Board - Iteration 2 - conclusion:
 <p align="left">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="600" height="300" /></p>
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="700" height="280" /></p>
 
 ***
 
