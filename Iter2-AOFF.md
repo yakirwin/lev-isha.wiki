@@ -1,21 +1,34 @@
 # Iteration 2 - Additional Offline Features
 
 ## Iteration Goals
-In this iteration we will focus on replying to the clients feedback (fixing and changing existing
-concepts such as color, fonts, etc) while adding additional
-features that the client asks for.
+- Resign the checklist activity.
+- Add the ability to record the sessions with the doctor.
+- Add a screen that will collect, display and organize said records.
+- Add the ability to share records.
+- Add the ability to save doctor checkups to the native calendar.
+- Add notifications to the app.
 
 ## Team Roles
 Our team is dynamic and issues are assigned on "as needed"-basis.
 
-## Relevant links
+## Task Management
+
+### Relevant links
 - [issues](https://github.com/yakirwin/lev-isha/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%201%20-%20MVP%22%20)
 - [main board](https://github.com/yakirwin/lev-isha/projects/1)
 - [source code of current app](https://github.com/yakirwin/lev-isha/tree/master/lev-isha)
 
-## Task Management
 #### Total Estimation
 We estimate the work length to be at 3 weeks.
+
+#### Screenshots
+Project Management Board - Iteration 2 - start:
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="700" height="300" /></p>
+
+Project Management Board - Iteration 2 - conclusion:
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="700" height="300" /></p>
 
 #### Abstract classes and APIs:
 - Create notification center in which the app would be able to inform the user
