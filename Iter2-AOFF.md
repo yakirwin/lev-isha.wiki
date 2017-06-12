@@ -1,5 +1,8 @@
 # Iteration 2 - Additional Offline Features
 
+## Table of Contents
+[Retrospective](#retrospective)
+
 ## Iteration Goals
 - Resign the checklist activity.
 - Add the ability to record the sessions with the doctor.
@@ -51,8 +54,6 @@ Project Management Board - Iteration 2 - start:
 Project Management Board - Iteration 2 - conclusion:
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="700" height="280" /></p>
-
-***
 
 ## Meetings Summaries
 We kept connected with the client all throughout the iteration, mainly by mail and phone. See [client feedback](https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF#client-feedback) for further information.
