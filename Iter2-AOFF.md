@@ -13,23 +13,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 
-### Relevant links
-- [issues](https://github.com/yakirwin/lev-isha/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%201%20-%20MVP%22%20)
-- [main board](https://github.com/yakirwin/lev-isha/projects/1)
-- [source code of current app](https://github.com/yakirwin/lev-isha/tree/master/lev-isha)
-
-#### Total Estimation
-We estimate the work length to be at 3 weeks.
-
-#### Screenshots
-Project Management Board - Iteration 2 - start:
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="700" height="300" /></p>
-
-Project Management Board - Iteration 2 - conclusion:
-<p align="center">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="700" height="300" /></p>
-
+### Programming requirements
 #### Abstract classes and APIs:
 - Create notification center in which the app would be able to inform the user
 of various events such as doctor inspections, reminders, etc.
@@ -51,14 +35,55 @@ links to appropriate resources.
 - Add boundary to the personal profile fields.
 - Remove the ability to add and delete personal profile entries, while also removing the last name field.
 
+### Relevant links
+- [issues](https://github.com/yakirwin/lev-isha/issues?utf8=%E2%9C%93&q=milestone%3A%22Iteration%201%20-%20MVP%22%20)
+- [main board](https://github.com/yakirwin/lev-isha/projects/1)
+- [source code of current app](https://github.com/yakirwin/lev-isha/tree/master/lev-isha)
+
+#### Total Estimation
+We estimate the work length to be at 3 weeks.
+
+#### Screenshots
+Project Management Board - Iteration 2 - start:
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="700" height="300" /></p>
+
+Project Management Board - Iteration 2 - conclusion:
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="700" height="300" /></p>
 
 ***
 
 ## Meetings Summaries
-We kept connected with the client all throughout the iteration, mainly by mail and phone. See [client feedback](https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF#client-feedback) for further iformation.
+We kept connected with the client all throughout the iteration, mainly by mail and phone. See [client feedback](https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF#client-feedback) for further information.
 
 ## Retrospective
-We re-designed the app according to the client review. Refined the checklist activity, record capabilities, screen and editing, notifications and overhaul enhancement of the application. We added needed translation, fixed bugs and tested on variety of android devices. Updated the app to support android O (android 8) while making sure the app can't be displayed in landscape in landscape mode. 
+We re-designed the app according to the client review. Refined the checklist activity, record capabilities, screen and editing, notifications and overhaul enhancement of the application. We added needed translation, fixed bugs and tested on variety of android devices. Updated the app to support android O (android 8) while making sure the app can't be displayed in landscape mode.
+
+### Screenshot from the end of the iteration
+#### Main Manu
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/1.png?raw=true" width="700" height="300" /></p>
+
+#### Personal Profile
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/2.png?raw=true" width="700" height="300" /></p>
+
+#### Records Screen
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/3.png?raw=true" width="700" height="300" /></p>
+
+#### The "Preparation To The Doctor" Screen
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/4.png?raw=true" width="700" height="300" /></p>
+
+#### The "At The Doctor" Screen
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/5.png?raw=true" width="700" height="300" /></p>
+
+#### Blood Test Result Screen
+<p align="center">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/6.png?raw=true" width="700" height="300" /></p>
 
 ### Process, Methods & Tools
 We used Android Studio as our main developing environment. Each of us writes his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Android Studio is a resource hog program).
