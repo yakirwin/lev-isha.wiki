@@ -14,6 +14,8 @@
 - [Documentation](#documentation)
 - [Meetings Summaries](#meetings-summaries)
 - [Retrospective](#retrospective)
+  *[What worked and worked less with this iteration](#what-worked-and-worked-less-with-this-iteration)
+  *[Project progress](#project-progress)
 - [Screenshot from the end of the iteration](#screenshot-from-the-end-of-the-iteration)
   * [Main Manu](#main-manu)
   * [Personal Profile](#personal-profile)
@@ -93,15 +95,27 @@ overall changes to existing assets includes:
 - Redesign of the content of the personal profile
 - Redesign of the personal health recommandations screen
 - Redesign of the checklist activity
+
 Besides changing and editing existing content we added exiting additional features, such as recording capabilities, with the ability to listen, share, delete and maintain all of your records with an in-app convenient interface.
 A blood test result guide that will help the user read its important values from every blood test taken, with extensive additional information for those who interested in reading further.
 Furthermore the app will now notify on upcoming doctor examination without any dependence of the actual phones calendar.
 the app has its own time keeping mechanism to keep tracks of important events, such as doctor examinations, birthdays and periodic checkups.
 An overhaul enhancement of the application has been taken place in the form of making the app more efficient and user friendly with big fonts and nice and alluring animations. additionally we added translations, fixed bugs and tested the app on variety of android devices. We also updated the app to support android O (android 8) as a way of future proofing the app, while making sure the app can't be displayed in landscape mode to prevent distorted display.
 
+#### What worked and worked less with this iteration:
+We didn't anticipated the amount of work it would require to implement the time-keeping mechanism, as it was hard to both write and test (checking that the notifications pops on time and when then should to).
+also the client had additional input on the apps design, as the feedback implied, they wanted to edit further the screen of the app.
+There facts will force us to postpone any additional new features, until every request is answered.
+Besides that, the animations turned out really good, it was a major boost to the overall appearance of the application,
+also the redesign of the checklist activity turned our to be really alluring and the client love it!
+
+#### Project progress:
+The project is in quite a good place, we implemented every feature that was initially asked by the client, so now we can focus on adding additional feature, while of course fixing any new problem that may rise.
+We do however need to stick to the timeline and not get carried away with objectives that are unobtainable in the remaining time frame.
+It is important to keep track of running objectives to see where we stand at all time.
 
 ### Screenshot from the end of the iteration
-#### Main Manu
+#### Main Menu
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/1.png?raw=true" width="290" height="510" /></p>
 
