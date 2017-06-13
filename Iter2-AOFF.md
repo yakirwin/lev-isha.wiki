@@ -11,6 +11,7 @@
   * [Relevant links](#relevant-links)
   * [Total Estimation](#total-estimation)
   * [Project board screenshots](#project-board-screenshots)
+- [Documentation](#documentation)
 - [Meetings Summaries](#meetings-summaries)
 - [Retrospective](#retrospective)
 - [Screenshot from the end of the iteration](#screenshot-from-the-end-of-the-iteration)
@@ -76,11 +77,28 @@ Project Management Board - Iteration 2 - conclusion:
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/EndOfIter2.png?raw=true" width="700" height="280" /></p>
 
+## Documentation
+- [Sequence Diagrams](https://github.com/yakirwin/lev-isha/wiki/SDS#uml-modeling)
+- [User Manual](https://github.com/yakirwin/lev-isha/wiki/User-Manual)
+- [Non-Functional Requirements](https://github.com/yakirwin/lev-isha/wiki/SDS#non-functional-requirements)
+
 ## Meetings Summaries
-We kept connected with the client all throughout the iteration, mainly by mail and phone. See [client feedback](https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF#client-feedback) for further information.
+We kept constant connection with the client all throughout this iteration, mainly by mail and phone. See [client feedback](https://github.com/yakirwin/lev-isha/wiki/Iter2-AOFF#client-feedback) for further information.
 
 ## Retrospective
-We re-designed the app according to the client review. Refined the checklist activity, record capabilities, screen and editing, notifications and overhaul enhancement of the application. We added needed translation, fixed bugs and tested on variety of android devices. Updated the app to support android O (android 8) while making sure the app can't be displayed in landscape mode.
+We re-designed the app according to the client review.
+overall changes to existing assets includes:
+- Redesign of the main menu
+- Redesign of the personal profile screen
+- Redesign of the content of the personal profile
+- Redesign of the personal health recommandations screen
+- Redesign of the checklist activity
+Besides changing and editing existing content we added exiting additional features, such as recording capabilities, with the ability to listen, share, delete and maintain all of your records with an in-app convenient interface.
+A blood test result guide that will help the user read its important values from every blood test taken, with extensive additional information for those who interested in reading further.
+Furthermore the app will now notify on upcoming doctor examination without any dependence of the actual phones calendar.
+the app has its own time keeping mechanism to keep tracks of important events, such as doctor examinations, birthdays and periodic checkups.
+An overhaul enhancement of the application has been taken place in the form of making the app more efficient and user friendly with big fonts and nice and alluring animations. additionally we added translations, fixed bugs and tested the app on variety of android devices. We also updated the app to support android O (android 8) as a way of future proofing the app, while making sure the app can't be displayed in landscape mode to prevent distorted display.
+
 
 ### Screenshot from the end of the iteration
 #### Main Manu
