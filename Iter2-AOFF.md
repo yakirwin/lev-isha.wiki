@@ -1,7 +1,24 @@
 # Iteration 2 - Additional Offline Features
 
 ## Table of Contents
-[Retrospective](#retrospective)
+- [Iteration Goals](#iteration-goals)
+- [Team Roles](#team-roles)
+- [Task Management](#task-management)
+- [Programming requirements](#programming-requirements)
+- [Abstract classes and APIs](#abstract-classes-and-apis)
+- [Components Graphical User Interfaces (GUIs)](#components-graphical-user-interfaces-guis)
+- [Additional requirements](#additional-requirements)
+- [Relevant links](#relevant-links)
+- [Total Estimation](#total-estimation)
+- [Project board screenshots](#project-board-screenshots)
+- [Meetings Summaries](#meetings-summaries)
+- [Retrospective](#retrospective)
+- [Screenshot from the end of the iteration](#screenshot-from-the-end-of-the-iteration)
+- [Process, Methods & Tools](#process-methods--tools)
+- [Client Feedback](#client-feedback)
+
+
+
 
 ## Iteration Goals
 - Resign the checklist activity.
@@ -46,7 +63,7 @@ links to appropriate resources.
 #### Total Estimation
 We estimate the work length to be at 3 weeks.
 
-#### Screenshots
+#### Project board screenshots
 Project Management Board - Iteration 2 - start:
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/StartOfIter2.png?raw=true" width="700" height="280" /></p>
