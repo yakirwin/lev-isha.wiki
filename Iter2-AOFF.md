@@ -4,8 +4,8 @@
 - [Iteration Goals](#iteration-goals)
 - [Team Roles](#team-roles)
 - [Task Management](#task-management)
-- [Programming requirements](#programming-requirements)
-- [Abstract classes and APIs](#abstract-classes-and-apis)
+  * [Programming requirements](#programming-requirements)
+  * [Abstract classes and APIs](#abstract-classes-and-apis)
 - [Components Graphical User Interfaces (GUIs)](#components-graphical-user-interfaces-guis)
 - [Additional requirements](#additional-requirements)
 - [Relevant links](#relevant-links)
@@ -33,7 +33,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 
-### Programming requirements
+### Programming requirements:
 #### Abstract classes and APIs:
 - Create notification center in which the app would be able to inform the user
 of various events such as doctor inspections, reminders, etc.
