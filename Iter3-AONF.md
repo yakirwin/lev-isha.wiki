@@ -25,7 +25,7 @@ We have changed the main menu for costumer request, we included Hanny Nahmias in
 
 #### Icon
 <p align="left">
-<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/icon.png?raw=true" width="290" height="290" stroke = "black" /></p>
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/icon.png?raw=true" width="200" height="200" stroke = "black" /></p>
 
 #### Store
 <p align="left">
