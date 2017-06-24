@@ -17,7 +17,7 @@
   * [What worked and worked less with this iteration](#what-worked-and-worked-less-with-this-iteration)
   * [Project progress](#project-progress)
 - [Screenshot from the end of the iteration](#screenshot-from-the-end-of-the-iteration)
-  * [Main Manu](#main-manu)
+  * [Main Menu](#main-menu)
   * [Personal Profile](#personal-profile)
   * [Records Screen](#records-screen)
   * [The "Preparation To The Doctor" Screen](#the-preparation-to-the-doctor-screen)
@@ -114,7 +114,7 @@ The project is in quite a good place, we implemented every feature that was init
 We do however need to stick to the timeline and not get carried away with objectives that are unobtainable in the remaining time frame.
 It is important to keep track of running objectives to see where we stand at all time.
 
-### Screenshot from the end of the iteration
+## Screenshot from the end of the iteration
 #### Main Menu
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/1.png?raw=true" width="290" height="510" /></p>
