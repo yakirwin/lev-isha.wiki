@@ -19,6 +19,8 @@ The costumer knew that we might skip them for lack in time.
 ## Team Roles
 Our team is dynamic and issues are assigned on "as needed"-basis.
 
+## Retrospective
+
 #### What worked and worked less with this iteration:
 Airing the beta version worked pretty well.
 The costumer opened a developer account pretty fast to upload and handle the application.
@@ -26,6 +28,13 @@ We had a few days with beta version to check for bugs on various phones and user
 
 What less worked was the bug fixing and design.
 It was hard to design the application in the way the costumer wanted.
+
+#### Project status:
+We have finished all the functionalities and designs we have agreed with the costumer.
+There were some functionalities the costumer wanted but was not included for lake in time.
+
+A beta version was released last week to android store and we already upgraded to open version.
+You can find the application here: [לבריאותך](https://play.google.com/store/apps/details?id=com.hadassah.azrieli.lev_isha&hl=en).
 
 #### Main Menu
 We have changed the main menu for costumer request, we included Hanny Nahmias in main menu.
