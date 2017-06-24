@@ -16,6 +16,9 @@ The application: [לבריאותך](https://play.google.com/store/apps/details?i
 Unfortunately we didn't finish the last two new functionalities the costumer asked for.
 The costumer knew that we might skip them for lack in time. 
 
+## Team Roles
+Our team is dynamic and issues are assigned on "as needed"-basis.
+
 #### Main Menu
 We have changed the main menu for costumer request, we included Hanny Nahmias in main menu.
 
