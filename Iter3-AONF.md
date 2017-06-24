@@ -1,4 +1,19 @@
 # Iteration 3 - Additional Online Features
+## Table of Contents
+- [Iteration Goals](#iteration-goals)
+- [Team Roles](#team-roles)
+- [Retrospective](#retrospective)
+  * [What worked and worked less with this iteration](#what-worked-and-worked-less-with-this-iteration)
+  * [Project status](#project-status)
+- [Screenshot from the end of the iteration](#screenshot-from-the-end-of-the-iteration)
+  * [Main Menu](#main-menu)
+  * [Personal Profile](#personal-profile)
+  * [Records Screen](#records-screen)
+  * [The "Preparation To The Doctor" Screen](#the-preparation-to-the-doctor-screen)
+  * [The "At The Doctor" Screen](#the-at-the-doctor-screen)
+  * [Blood Test Result Screen](#blood-test-result-screen)
+  * [Application icon](#application-icon)
+  * [Store](#store)
 
 ## Iteration Goals
 - Bugs fixing.
@@ -63,10 +78,7 @@ We have changed the main menu for costumer request, we included Hanny Nahmias in
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/6.png?raw=true" width="290" height="510" /></p>
 
-
-
-### Screenshot from android store and application icon
-#### Icon
+#### Application icon
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/icon.png?raw=true" width="200" height="200" stroke = "black" /></p>
 
