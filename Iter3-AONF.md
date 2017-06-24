@@ -8,6 +8,7 @@
 
 In this last iteration we focused on all the bugs, it took most of this iteration time.
 We also worked on the app design since the costumer asked specifically for Hanny Nahmias picture in the app.
+We also had to design an icon and a store banner.
 
 We have aired a beta version of the app at  18.6.2017 and after fixing all the bugs we updated it to an open app over the store.
 The application: [לבריאותך](https://play.google.com/store/apps/details?id=com.hadassah.azrieli.lev_isha&hl=en).
