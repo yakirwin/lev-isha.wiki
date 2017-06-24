@@ -43,7 +43,28 @@ We have changed the main menu for costumer request, we included Hanny Nahmias in
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/Main%20Menu.png?raw=true" width="290" height="510" /></p>
 
+#### Personal Profile
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/2.png?raw=true" width="290" height="510" /></p>
 
+#### Records Screen
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/3.png?raw=true" width="290" height="510" /></p>
+
+#### The "Preparation To The Doctor" Screen
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/4.png?raw=true" width="290" height="510" /></p>
+
+#### The "At The Doctor" Screen
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/5.png?raw=true" width="290" height="510" /></p>
+
+#### Blood Test Result Screen
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/6.png?raw=true" width="290" height="510" /></p>
+
+
+###Screenshot of store and icon
 #### Icon
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/icon.png?raw=true" width="200" height="200" stroke = "black" /></p>
