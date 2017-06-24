@@ -7,3 +7,7 @@ We have changed the main menu for costumer request, we included Hanny Nahmias in
 
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/Main%20Menu.png?raw=true" width="290" height="510" /></p>
+
+#### Store
+<p align="left">
+<img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/Store.png?raw=true" width="290" height="510" /></p>
