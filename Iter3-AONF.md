@@ -36,6 +36,7 @@ There were some functionalities the costumer wanted but was not included for lak
 A beta version was released last week to android store and we already upgraded to open version.
 You can find the application here: [לבריאותך](https://play.google.com/store/apps/details?id=com.hadassah.azrieli.lev_isha&hl=en).
 
+### Screenshot from the end of the iteration
 #### Main Menu
 We have changed the main menu for costumer request, we included Hanny Nahmias in main menu.
 
