@@ -64,7 +64,7 @@ We have changed the main menu for costumer request, we included Hanny Nahmias in
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/6.png?raw=true" width="290" height="510" /></p>
 
 
-###Screenshot of store and icon
+### Screenshot of store and icon
 #### Icon
 <p align="left">
 <img src="https://github.com/yakirwin/lev-isha/blob/master/raw_materials/icon.png?raw=true" width="200" height="200" stroke = "black" /></p>
