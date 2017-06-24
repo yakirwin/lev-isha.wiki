@@ -1,6 +1,19 @@
 # Iteration 3 - Additional Online Features
 
+## Iteration Goals
+- Bugs fixing.
+- Add Hanny Nahmias Picture to the app.
+- Add new screen to upload file.
+- Add multiple checklists option and saving them.
 
+In this last iteration we focused on all the bugs, it took most of this iteration time.
+We also worked on the app design since the costumer asked specifically for Hanny Nahmias picture in the app.
+
+We have aired a beta version of the app at  18.6.2017 and after fixing all the bugs we updated it to an open app over the store.
+The application: [לבריאותך](https://play.google.com/store/apps/details?id=com.hadassah.azrieli.lev_isha&hl=en).
+
+Unfortunately we didn't finish the last two new functionalities the costumer asked for.
+The costumer knew that we might skip them for lack in time. 
 
 #### Main Menu
 We have changed the main menu for costumer request, we included Hanny Nahmias in main menu.
