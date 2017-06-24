@@ -19,6 +19,14 @@ The costumer knew that we might skip them for lack in time.
 ## Team Roles
 Our team is dynamic and issues are assigned on "as needed"-basis.
 
+#### What worked and worked less with this iteration:
+Airing the beta version worked pretty well.
+The costumer opened a developer account pretty fast to upload and handle the application.
+We had a few days with beta version to check for bugs on various phones and users.
+
+What less worked was the bug fixing and design.
+It was hard to design the application in the way the costumer wanted.
+
 #### Main Menu
 We have changed the main menu for costumer request, we included Hanny Nahmias in main menu.
 
