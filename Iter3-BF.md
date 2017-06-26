@@ -1,4 +1,4 @@
-# Iteration 3 - Additional Online Features
+# Iteration 3 - Bug Fixing
 ## Table of Contents
 - [Iteration Goals](#iteration-goals)
 - [Team Roles](#team-roles)
